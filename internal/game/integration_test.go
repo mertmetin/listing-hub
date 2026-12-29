@@ -48,14 +48,26 @@ func TestPickSaveGet(t *testing.T) {
 	ctx := context.Background()
 	pool := isolated(t)
 	week := time.Date(2026, 12, 7, 0, 0, 0, 0, time.UTC)
-	areas := []string{"Orleans", "Kanata", "Barrhaven", "Nepean", "Stittsville"}
-	for i, area := range areas {
+	// Choose allows two pairs per home type, price band and condo, so the
+	// areas differ enough for all five to fit in one week.
+	areas := []struct {
+		name, subType string
+		price         float64
+	}{
+		{"Orleans", "Detached", 600000},
+		{"Kanata", "Detached", 750000},
+		{"Barrhaven", "Att/Row/Townhouse", 605000},
+		{"Nepean", "Semi-Detached", 755000},
+		{"Stittsville", "Condo Townhouse", 400000},
+	}
+	for i, a := range areas {
+		area := a.name
 		for j, gap := range []float64{0.10, 0.06, 0.04} {
-			for k, price := range []float64{600000 + float64(i*5000+j*1000), 0} {
+			for k, price := range []float64{a.price + float64(j*1000), 0} {
 				if k == 1 {
-					price = (600000 + float64(i*5000+j*1000)) * (1 + gap)
+					price = (a.price + float64(j*1000)) * (1 + gap)
 				}
-				r := rec(area, fmt.Sprintf("%d - %s", i, area), "Detached", fmt.Sprintf("%s%d%d", area, j, k), 3, 2)
+				r := rec(area, fmt.Sprintf("%d - %s", i, area), a.subType, fmt.Sprintf("%s%d%d", area, j, k), 3, 2)
 				raw, _ := json.Marshal(r)
 				on := week.AddDate(0, -3, k*5)
 				if _, err := pool.Exec(ctx, `INSERT INTO sold_listings (listing_key, county, mls_status, close_price,
