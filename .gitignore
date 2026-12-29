@@ -16,3 +16,6 @@ tokens.json
 coverage.out
 .DS_Store
 /deploy/prod/data/
+
+# Search embedder
+embedder/node_modules/

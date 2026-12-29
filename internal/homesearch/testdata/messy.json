@@ -1,0 +1,22 @@
+[
+ {"site":"hotrentals","text":"looking for a place around 2 grand, 2 beds","filters":{"rent":true,"min_price":1700,"max_price":2200,"min_beds":2}},
+ {"site":"hotrentals","text":"1bdrm+den ottawa no more then 1900","filters":{"rent":true,"max_price":1900,"min_beds":1,"place":"Ottawa"}},
+ {"site":"hotrentals","text":"cheap studio near westboro, max 1400","filters":{"rent":true,"max_price":1400,"studio":true,"place":"Westboro"}},
+ {"site":"hotrentals","text":"we are 4 people need 3 rooms under 3000","filters":{"rent":true,"max_price":3000,"min_beds":3}},
+ {"site":"hotrentals","text":"apt for me and my cat, budget 1800","filters":{"rent":true,"max_price":1800,"types":["condo"],"pets":true}},
+ {"site":"hotrentals","text":"Ottawa'da 2 odalı kiralık daire, en fazla 2200 dolar","filters":{"rent":true,"max_price":2200,"min_beds":2,"types":["condo"],"place":"Ottawa"}},
+ {"site":"hotrentals","text":"appartement 2 chambres à Vanier, max 2000$","filters":{"rent":true,"max_price":2000,"min_beds":2,"types":["condo"],"place":"Vanier"}},
+ {"site":"hotrentals","text":"town home in kanatta 3 br","filters":{"rent":true,"min_beds":3,"types":["townhouse"],"place":"Kanata"}},
+ {"site":"hotrentals","text":"2 bed 2 bath w parking for 2 cars under 2.8k","filters":{"rent":true,"max_price":2800,"min_beds":2,"min_baths":2,"parking":2}},
+ {"site":"hotrentals","text":"low condo fees, 1 bed","filters":{"rent":true,"min_beds":1}},
+ {"site":"mertmetin","text":"house orleans 3 bed under 700","filters":{"rent":false,"max_price":700000,"min_beds":3,"types":["house"],"place":"Orleans"}},
+ {"site":"mertmetin","text":"condo or townhouse up to half a million","filters":{"rent":false,"max_price":500000,"types":["condo","townhouse"]}},
+ {"site":"mertmetin","text":"600-750k 4 bedrooms barrhaven","filters":{"rent":false,"min_price":600000,"max_price":750000,"min_beds":4,"place":"Barrhaven"}},
+ {"site":"mertmetin","text":"something to rent in centretown for 2100","filters":{"rent":true,"max_price":2100,"place":"Centretown"}},
+ {"site":"mertmetin","text":"triplex for investment, under 1.1 mil","filters":{"rent":false,"max_price":1100000,"types":["multi"]}},
+ {"site":"mertmetin","text":"semi with garage kanata","filters":{"rent":false,"types":["semi"],"parking":1,"place":"Kanata"}},
+ {"site":"homestock","text":"detached in toronto 3+1 beds less than 1.3M","filters":{"rent":false,"max_price":1300000,"min_beds":3,"types":["house"],"place":"Toronto"}},
+ {"site":"homestock","text":"hamilton houses between 500 and 650","filters":{"rent":false,"min_price":500000,"max_price":650000,"types":["house"],"place":"Hamilton"}},
+ {"site":"homestock","text":"two bedroom condo, dont want to pay more than 550000","filters":{"rent":false,"max_price":550000,"min_beds":2,"types":["condo"]}},
+ {"site":"homestock","text":"starter home for a young couple, 450 tops","filters":{"rent":false,"max_price":450000}}
+]

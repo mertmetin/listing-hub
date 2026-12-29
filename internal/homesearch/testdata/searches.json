@@ -1,0 +1,361 @@
+[
+ {
+  "site": "hotrentals",
+  "query": "bright 2 bed under 2600",
+  "traits": [
+   "bright"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "sunny one bedroom in Centretown",
+  "traits": [
+   "bright"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "lots of natural light, 2 bedrooms, Ottawa",
+  "traits": [
+   "bright"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "quiet apartment in Vanier",
+  "traits": [
+   "quiet"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "2 bed somewhere peaceful with no street noise",
+  "traits": [
+   "quiet"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "apartment good for working from home",
+  "traits": [
+   "wfh"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "home office, 2 bedrooms, under $2800",
+  "traits": [
+   "wfh"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "place for a remote worker in Westboro",
+  "traits": [
+   "wfh"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "close to public transit in Toronto",
+  "traits": [
+   "transit"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "no car, need easy commute, under 2300",
+  "traits": [
+   "transit"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "near the subway or train, 1 bed",
+  "traits": [
+   "transit"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "modern renovated condo",
+  "traits": [
+   "reno"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "2 bedroom with an updated kitchen in Kanata",
+  "traits": [
+   "reno"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "newly renovated 1 bedroom under 2200",
+  "traits": [
+   "reno"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "good for kids, 3 bedrooms",
+  "traits": [
+   "family"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "family friendly townhouse near schools",
+  "traits": [
+   "family"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "rental with a balcony or patio, pet friendly",
+  "traits": [
+   "outdoor"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "outdoor space for a barbecue in Ottawa",
+  "traits": [
+   "outdoor"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "lots of storage, 2 bed",
+  "traits": [
+   "storage"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "big closets under 2500",
+  "traits": [
+   "storage"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "close to nature and walking trails",
+  "traits": [
+   "nature"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "near the water for running, 1 bedroom",
+  "traits": [
+   "nature"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "bright and quiet 2 bed in Ottawa",
+  "traits": [
+   "bright",
+   "quiet"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "bright apartment, good for working from home",
+  "traits": [
+   "bright",
+   "wfh"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "quiet, work from home, under 2700",
+  "traits": [
+   "quiet",
+   "wfh"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "renovated and close to transit",
+  "traits": [
+   "reno",
+   "transit"
+  ]
+ },
+ {
+  "site": "hotrentals",
+  "query": "sunny with a balcony, dogs allowed",
+  "traits": [
+   "bright",
+   "outdoor"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "quiet street, good for kids, under 800",
+  "traits": [
+   "quiet",
+   "family"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "house with space for my parents",
+  "traits": [
+   "inlaw"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "in-law suite under 900k",
+  "traits": [
+   "inlaw"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "multigenerational home in Orleans",
+  "traits": [
+   "inlaw"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "3 bed near good schools and parks",
+  "traits": [
+   "family"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "move-in ready, renovated, 3 bedrooms",
+  "traits": [
+   "reno"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "home office and lots of light",
+  "traits": [
+   "wfh",
+   "bright"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "backs onto trees, no rear neighbours",
+  "traits": [
+   "nature"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "townhouse close to the train",
+  "traits": [
+   "transit"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "3 bedroom in Kanata near walking trails",
+  "traits": [
+   "nature"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "nice backyard deck for summer dinners",
+  "traits": [
+   "outdoor"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "peaceful neighbourhood, detached",
+  "traits": [
+   "quiet"
+  ]
+ },
+ {
+  "site": "mertmetin",
+  "query": "sunny house in Barrhaven under 1.1m",
+  "traits": [
+   "bright"
+  ]
+ },
+ {
+  "site": "homestock",
+  "query": "bright semi under 900k",
+  "traits": [
+   "bright"
+  ]
+ },
+ {
+  "site": "homestock",
+  "query": "somewhere for grandparents to live with us",
+  "traits": [
+   "inlaw"
+  ]
+ },
+ {
+  "site": "homestock",
+  "query": "quiet detached house close to nature",
+  "traits": [
+   "quiet",
+   "nature"
+  ]
+ },
+ {
+  "site": "homestock",
+  "query": "new kitchen, 3 bed, Toronto",
+  "traits": [
+   "reno"
+  ]
+ },
+ {
+  "site": "homestock",
+  "query": "easy commute by train in Hamilton",
+  "traits": [
+   "transit"
+  ]
+ },
+ {
+  "site": "homestock",
+  "query": "house for a family with young children",
+  "traits": [
+   "family"
+  ]
+ },
+ {
+  "site": "homestock",
+  "query": "condo with a terrace",
+  "traits": [
+   "outdoor"
+  ]
+ },
+ {
+  "site": "homestock",
+  "query": "study for remote work, 2 bed",
+  "traits": [
+   "wfh"
+  ]
+ },
+ {
+  "site": "homestock",
+  "query": "plenty of cupboard space",
+  "traits": [
+   "storage"
+  ]
+ },
+ {
+  "site": "homestock",
+  "query": "bright, renovated, 3 bedrooms under 850",
+  "traits": [
+   "bright",
+   "reno"
+  ]
+ }
+]
